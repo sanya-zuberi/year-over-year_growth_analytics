@@ -1,0 +1,11 @@
+type,factor,evidence
+Driver,Station roll-out,Stations grew from 8 to 33; station-days explain 118% of the 2024 revenue gain
+Driver,Fully productive from day one,"A new station sells 13.9 sessions a day in its first 3 months, the same as after 24 months (13.8)"
+Driver,Price rise in 2023,Price per kWh rose 25% and added 24% of the 2023 revenue gain with no visible loss of demand
+Driver,Existing customers charging more often,Sessions per active customer rose from 5.3 to 27.9
+Inhibitor,No customer acquisition,"Only 2 new customers in 2024; 8,000 customers ever, 6,000 active"
+Inhibitor,No same-station growth,"Sessions per station-day: 13.92, 13.88, 13.85"
+Inhibitor,Price cut in 2024,"Price per kWh fell 8% and removed 15% of the 2024 revenue gain, with no extra demand"
+Inhibitor,Falling value of a session,Revenue per session fell from 30.0 to 27.2; energy per session from 49.5 to 46.3 kWh
+Inhibitor,Low use of chargers,"Chargers are in use 5.7% of the time, so more chargers add capacity, not demand"
+Inhibitor,Revenue rests on frequent customers,Customers with 25+ sessions a year are 33% of active customers and earn 75% of revenue (35% in 2022)
